@@ -1,6 +1,6 @@
 cask "graft" do
-  version "0.2.1"
-  sha256 "52e73b552057a31cf4743617e8738b763c060b0259c4bc623f5b4e5e4879dac5"
+  version "0.2.2"
+  sha256 "456ca26d68dc46401e2ddddb27dcde925ae84b290ff230ef77214f67f4475df3"
 
   url "https://github.com/jeonjw85/Graft/releases/download/v#{version}/Graft-#{version}.dmg",
       verified: "github.com/jeonjw85/Graft/"
