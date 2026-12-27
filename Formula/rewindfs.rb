@@ -6,7 +6,7 @@ class Rewindfs < Formula
   desc "APFS snapshot checkpoints for your folder (CLI: rewind)"
   homepage "https://github.com/jeonjw85/rewindfs"
   url "https://github.com/jeonjw85/rewindfs/releases/download/v0.1.0/rewindfs-v0.1.0-macos-universal.tar.gz"
-  sha256 "4230def467b39c753ffb49c0e87d4c55b58c6732160f069faac3a770b70837af"
+  sha256 "03e03cc45c45b8f6f10b6eac44f071a772a575ec9757ac377711b5e562d1fd9e"
   version "0.1.0"
   license "MIT"
 
