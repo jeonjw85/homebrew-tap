@@ -17,3 +17,12 @@ brew upgrade --cask profnote
 ```
 
 Cask versions follow published GitHub Releases. The bump workflows run hourly and can also be started by hand from the Actions tab.
+
+## rewindfs
+
+APFS snapshot checkpoints for your folder (CLI: `rewind`)
+
+```bash
+brew install jeonjw85/tap/rewindfs
+brew upgrade rewindfs
+```
