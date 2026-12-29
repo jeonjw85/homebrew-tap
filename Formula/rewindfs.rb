@@ -5,9 +5,9 @@
 class Rewindfs < Formula
   desc "Copy-on-write folder snapshot CLI for macOS, Windows and Linux (rewind)"
   homepage "https://github.com/jeonjw85/rewindfs"
-  url "https://github.com/jeonjw85/rewindfs/releases/download/v0.3.0/rewindfs-v0.3.0-macos-universal.tar.gz"
-  sha256 "bb1f364172db740e9a86522e96d9190bab23ec117486443dc014ac323c793efb"
-  version "0.3.0"
+  url "https://github.com/jeonjw85/rewindfs/releases/download/v0.3.1/rewindfs-v0.3.1-macos-universal.tar.gz"
+  sha256 "caa13b816c7e0c4831512a55ad61fa9c59416e28439332a9c4654d7fd9113e39"
+  version "0.3.1"
   license "MIT"
 
   depends_on macos: :ventura
